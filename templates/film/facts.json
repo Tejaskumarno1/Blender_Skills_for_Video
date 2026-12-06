@@ -1,0 +1,34 @@
+{
+  "history_markers": "withdrawn|history|change log|superseded|replaced|\\[v\\d+\\]|\\bwas\\b|\\bold\\b|ruling|closed",
+  "frame_table": {
+    "file": "01_PRE_PRODUCTION/shot_list.md",
+    "total_frames": 0,
+    "shots": 0
+  },
+  "stale": [
+    {
+      "name": "example: train length",
+      "canonical": "24.2 m",
+      "owner": "set_design.md",
+      "pattern": "\\b(22\\.5|23) ?m\\b.*(train|carriage)"
+    }
+  ],
+  "ruled_cameras": {
+    "S01a": {
+      "ruling": "example: director v3 ruling 8",
+      "start": {
+        "cam": [
+          0.0,
+          -10.0,
+          1.5
+        ],
+        "aim": [
+          0.0,
+          0.0,
+          1.2
+        ],
+        "mm": 35
+      }
+    }
+  }
+}

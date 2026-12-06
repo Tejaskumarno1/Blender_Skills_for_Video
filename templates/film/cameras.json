@@ -1,0 +1,8 @@
+{
+  "S01a": {
+    "start": {"cam": [0.0, -10.0, 1.5], "aim": [0.0, 0.0, 1.2], "mm": 35},
+    "end": {"cam": [0.0, -9.0, 1.5], "aim": [0.0, 0.0, 1.2], "mm": 35},
+    "room": false,
+    "note": "example entry: delete or replace. Metres, Blender world axes, z absolute. 'end' only for moves. room=true means room-local coordinates (set_design room origin). Put 'unconfirmed' in the note until the cinematographer has checked it."
+  }
+}

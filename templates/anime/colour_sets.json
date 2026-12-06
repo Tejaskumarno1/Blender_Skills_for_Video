@@ -1,0 +1,46 @@
+{
+ "note": "One entry per time of day or mood. mult scales every palette colour, tint multiplies it (r,g,b). Use the same set across a scene; the colour script lists which set each scene uses.",
+ "sets": {
+  "day": {
+   "mult": 1.0,
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "bg": "#f4f4f8"
+  },
+  "dusk": {
+   "mult": 0.85,
+   "tint": [
+    1.0,
+    0.82,
+    0.72
+   ],
+   "bg": "#e8c9b0"
+  },
+  "night": {
+   "mult": 0.55,
+   "tint": [
+    0.6,
+    0.7,
+    1.0
+   ],
+   "bg": "#1c2440"
+  }
+ },
+ "colour_script": [
+  {
+   "scene": "S01",
+   "set": "day"
+  },
+  {
+   "scene": "S02",
+   "set": "dusk"
+  },
+  {
+   "scene": "S03",
+   "set": "night"
+  }
+ ]
+}

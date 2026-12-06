@@ -1,0 +1,9 @@
+*.blend
+*.blend1
+*.pyc
+__pycache__/
+*.log
+*.mp4
+*.wav
+*.npy
+SKILL_backup_*.md

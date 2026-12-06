@@ -1,0 +1,208 @@
+{
+ "name": "CHARACTER_NAME",
+ "note": "Template. Fill from the model sheet: file (or box on a sheet image), pivot (px in the part), attach (px in the PARENT image), z (draw order, higher = nearer). Palette = the flat colours of the sheet. proportions = ranges checked by model_check.py.",
+ "px_per_m": 500,
+ "parts": {
+  "torso": {
+   "file": "torso.png",
+   "pivot": [
+    75,
+    125
+   ],
+   "parent": null,
+   "z": 0
+  },
+  "head": {
+   "file": "head.png",
+   "pivot": [
+    110,
+    235
+   ],
+   "parent": "torso",
+   "attach": [
+    75,
+    8
+   ],
+   "z": 2
+  },
+  "eyes": {
+   "variants": {
+    "open": "eyes_open.png",
+    "closed": "eyes_closed.png"
+   },
+   "pivot": [
+    70,
+    30
+   ],
+   "parent": "head",
+   "attach": [
+    110,
+    140
+   ],
+   "z": 3
+  },
+  "mouth": {
+   "variants": {
+    "closed": "mouth_closed.png",
+    "half": "mouth_half.png",
+    "open": "mouth_open.png"
+   },
+   "pivot": [
+    40,
+    25
+   ],
+   "parent": "head",
+   "attach": [
+    110,
+    195
+   ],
+   "z": 3
+  },
+  "arm_u_L": {
+   "file": "arm_u.png",
+   "pivot": [
+    25,
+    14
+   ],
+   "parent": "torso",
+   "attach": [
+    20,
+    30
+   ],
+   "z": 1
+  },
+  "arm_l_L": {
+   "file": "arm_l.png",
+   "pivot": [
+    25,
+    12
+   ],
+   "parent": "arm_u_L",
+   "attach": [
+    25,
+    116
+   ],
+   "z": 1
+  },
+  "arm_u_R": {
+   "file": "arm_u.png",
+   "pivot": [
+    25,
+    14
+   ],
+   "parent": "torso",
+   "attach": [
+    130,
+    30
+   ],
+   "z": -1
+  },
+  "arm_l_R": {
+   "file": "arm_l.png",
+   "pivot": [
+    25,
+    12
+   ],
+   "parent": "arm_u_R",
+   "attach": [
+    25,
+    116
+   ],
+   "z": -1
+  },
+  "leg_u_L": {
+   "file": "leg_u.png",
+   "pivot": [
+    30,
+    14
+   ],
+   "parent": "torso",
+   "attach": [
+    50,
+    236
+   ],
+   "z": 0
+  },
+  "leg_l_L": {
+   "file": "leg_l.png",
+   "pivot": [
+    30,
+    14
+   ],
+   "parent": "leg_u_L",
+   "attach": [
+    30,
+    136
+   ],
+   "z": 0
+  },
+  "leg_u_R": {
+   "file": "leg_u.png",
+   "pivot": [
+    30,
+    14
+   ],
+   "parent": "torso",
+   "attach": [
+    100,
+    236
+   ],
+   "z": -1
+  },
+  "leg_l_R": {
+   "file": "leg_l.png",
+   "pivot": [
+    30,
+    14
+   ],
+   "parent": "leg_u_R",
+   "attach": [
+    30,
+    136
+   ],
+   "z": -1
+  },
+  "foot_L": {
+   "file": "foot.png",
+   "pivot": [
+    30,
+    20
+   ],
+   "parent": "leg_l_L",
+   "attach": [
+    30,
+    140
+   ],
+   "z": 0
+  },
+  "foot_R": {
+   "file": "foot.png",
+   "pivot": [
+    30,
+    20
+   ],
+   "parent": "leg_l_R",
+   "attach": [
+    30,
+    140
+   ],
+   "z": -1
+  }
+ },
+ "palette": {
+  "skin": "#ffd6b2",
+  "hair": "#3c285a",
+  "shirt": "#466ec8",
+  "trousers": "#323c5a",
+  "mouth": "#aa3c3c",
+  "shoe": "#784628"
+ },
+ "proportions": {
+  "head_to_total": [
+   0.15,
+   0.45
+  ]
+ },
+ "ink": "#101018",
+ "shade": 0.72
+}

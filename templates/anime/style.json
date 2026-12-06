@@ -1,0 +1,41 @@
+{
+ "line_px": 2.2,
+ "ink": "#101018",
+ "shadow": {
+  "on": true,
+  "light": [
+   0.6,
+   0.8
+  ],
+  "depth": 0.08,
+  "min_frac": 0.15,
+  "tone_multiplier": 0.72
+ },
+ "animate_on": {
+  "default": 2,
+  "dialogue_holds": 3,
+  "fast_action": 1,
+  "note": "ones only for fast action, and say why"
+ },
+ "mouth_shapes": [
+  "closed",
+  "half",
+  "open"
+ ],
+ "blink": {
+  "mean_seconds": 3.6,
+  "closed_frames": 3
+ },
+ "composite": {
+  "bloom": 0.25,
+  "bloom_threshold": 0.9,
+  "fringe": 0.0,
+  "grain": 0.025,
+  "vignette": 0.18
+ },
+ "view_transform": "Standard",
+ "camera": {
+  "type": "ORTHO",
+  "multiplane": true
+ }
+}
